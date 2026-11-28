@@ -81,16 +81,14 @@ aae1e2c1a5a2a360be4d849a503ced184425913f89b5f5967ac7231281970d0b  SDL2_real.dll
 bc6f6b5e2a0349f427b27e99af8a4b89b2db5d9540c07ad67c4961d48c58534c  Geneforge Mutagen Files\GF1ScenData.dat
 ```
 
-（正式打包時會更新）
-
 ## 製作人員
 
-- 企劃、校對、實機測試：（待填）
+- 企劃、校對、實機測試：ilove305mmm
 - 翻譯與程式：Claude Opus 5.5（Anthropic）
 
 ## 更新紀錄
 
-- **v1.0**（待定）：首次發布
+- **v1.0**（2026-11-28）：首次發布
 
 ## 聲明與授權
 
