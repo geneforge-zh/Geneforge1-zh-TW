@@ -9,7 +9,7 @@
 ## 下載
 
 - **GitHub**：到右側的 **Releases**，下載最新版的 `Geneforge1_Mutagen_繁體中文化_vX.X.zip`
-- **Google Drive**：（連結待補）
+- **Google Drive**：[Geneforge1_Mutagen_繁體中文化_v1.0.zip](https://drive.google.com/file/d/1Qzb6DdBOCT2TStYmLCAE96GVwH4Sv58B/view?usp=sharing)
 
 **請只從以上管道下載。** 他人轉傳的檔案可能被修改過，本中文化不對其負責。
 
